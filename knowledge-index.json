@@ -1,0 +1,50 @@
+{
+  "repository": "Engineering Knowledge Repository",
+  "version": "1.0.0",
+  "maturity_levels": {
+    "L0": "Observation",
+    "L1": "Hypothesis",
+    "L2": "Pattern",
+    "L3": "Formalized Principle",
+    "L4": "Tested Primitive",
+    "L5": "Stable ECP"
+  },
+  "entries": [
+    {
+      "id": "ECP-001",
+      "name": "Soft Threshold Penalty",
+      "type": "ECP",
+      "status": "Stable",
+      "confidence": "Verified",
+      "level": "L5",
+      "path": "/knowledge/ecps/soft-threshold-penalty/README.md"
+    },
+    {
+      "id": "PAT-001",
+      "name": "System Health Index",
+      "type": "Pattern",
+      "status": "Validated",
+      "confidence": "Verified",
+      "level": "L2",
+      "path": "/knowledge/patterns/system-health-index/README.md"
+    },
+    {
+      "id": "LAW-001",
+      "name": "Control without Feedback leads to Instability",
+      "type": "Law",
+      "status": "Stable",
+      "confidence": "Strongly Supported",
+      "level": "L3",
+      "path": "/knowledge/laws/control-feedback-instability/README.md"
+    },
+    {
+      "id": "PRIN-001",
+      "name": "Dependencies must be a DAG",
+      "type": "Principle",
+      "status": "Stable",
+      "confidence": "Verified",
+      "level": "L3",
+      "path": "/knowledge/principles/dag-dependencies/README.md"
+    }
+  ]
+}
